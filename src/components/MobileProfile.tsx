@@ -1,6 +1,10 @@
 import { ArrowUpRight, MapPin } from "lucide-react";
 
-function MobileProfile() {
+type MobileProfileProps = {
+  onSendEmail: () => void;
+};
+
+function MobileProfile({ onSendEmail }: MobileProfileProps) {
   const sections = [
     ["Overview", "#about"],
     ["Experience", "#experience"],
@@ -11,8 +15,7 @@ function MobileProfile() {
   ];
 
   return (
-      <div className="flex flex-col">
-
+    <div className="flex flex-col">
       <div className="-mx-4">
         {/* Compact top bar */}
         <header className="flex items-center justify-between gap-2 border-b border-[#C0C9C2] bg-[#F6FBF4] px-6 py-4">
@@ -20,13 +23,14 @@ function MobileProfile() {
             Tinte Lehlohonolo
           </span>
 
-          <a
-            href="mailto:tintelehlohonolo359@gmail.com"
+          <button
+            type="button"
+            onClick={onSendEmail}
             className="inline-flex items-center gap-1 font-label text-xs font-bold text-[#013626]"
           >
             Email
             <ArrowUpRight size={14} />
-          </a>
+          </button>
         </header>
 
         {/* Horizontal navigation */}
@@ -75,12 +79,13 @@ function MobileProfile() {
         </p>
 
         <div className="grid grid-cols-2 gap-2 pt-1">
-          <a
-            href="mailto:tintelehlohonolo359@gmail.com"
+          <button
+            type="button"
+            onClick={onSendEmail}
             className="inline-flex items-center justify-center gap-1 rounded bg-[#013626] px-3 py-2.5 font-label text-sm font-bold text-white transition-colors hover:bg-[#1E4D3B]"
           >
             Send email
-          </a>
+          </button>
 
           <a
             href="https://github.com/Otshepahetse"

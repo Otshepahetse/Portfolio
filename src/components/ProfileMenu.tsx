@@ -1,6 +1,11 @@
 import { MapPin, Mail} from 'lucide-react';
+type ProfileMenuProps = {
+  onSendEmail: () => void;
+};
+function ProfileMenu({ onSendEmail }: ProfileMenuProps) {
 
-function ProfileMenu() {
+
+
   return (
     <aside className="flex flex-col gap-4 lg:sticky lg:top-6 lg:self-start">
 
@@ -57,13 +62,14 @@ function ProfileMenu() {
       </nav>
 
       <div className="flex flex-col gap-1.5">
-        <a
-        href="mailto:tintelehlohonolo359@gmail.com"
-        className="inline-flex items-center justify-center gap-2 rounded bg-[#013626] px-3 py-1.5 text-xs font-bold text-white hover:bg-[#1E4D3B]"
+        <button
+          type="button"
+          onClick={onSendEmail}
+          className="inline-flex items-center justify-center gap-2 rounded bg-[#013626] px-3 py-1.5 text-xs font-bold text-white hover:bg-[#1E4D3B]"
         >
-        <Mail size={14} strokeWidth={1.8} />
-        Send email
-        </a>
+          <Mail size={14} strokeWidth={1.8} />
+          Send email
+        </button>
 
         <a
           href="https://github.com/Otshepahetse"
