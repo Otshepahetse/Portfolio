@@ -32,7 +32,7 @@ function ProfileMenu({ onSendEmail }: ProfileMenuProps) {
         />
 
         <span className="font-mono text-[11px]">
-            Randburg, Gauteng
+            Randburg, Gauteng, South Africa
         </span>
         </span>
 

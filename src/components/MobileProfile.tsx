@@ -64,7 +64,7 @@ function MobileProfile({ onSendEmail }: MobileProfileProps) {
 
           <span className="inline-flex w-fit items-center gap-1 rounded-sm border border-[#C0C9C2] bg-white px-2 py-1 text-[#414944]">
             <MapPin size={14} className="text-[#013626]" />
-            <span className="font-mono text-xs">Randburg, Gauteng</span>
+            <span className="font-mono text-xs">Randburg, Gauteng, South Africa</span>
           </span>
         </div>
 
