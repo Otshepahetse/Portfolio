@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Red+Hat+Mono:wght@500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Brand colours */
+  --color-primary: #013636;
+  --color-secondary: #944a19;
+  --color-tertiary: #4c2120;
+
+  /* Surface colours */
+  --color-surface: #f6fbf4;
+  --color-surface-secondary: #ebefe9;
+  --color-card: #ffffff;
+
+  /* Text colours */
+  --color-text-primary: #253b35;
+  --color-text-secondary: #73847b;
+
+  /* Borders */
+  --color-outline: #dce5dc;
+
+  /* Typography */
+  --font-display: "Newsreader", serif;
+  --font-headline: "Newsreader", serif;
+
+  --font-title: "Lato", sans-serif;
+  --font-body: "Lato", sans-serif;
+  --font-label: "Lato", sans-serif;
+
+  --font-mono: "Red Hat Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-surface-secondary);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
